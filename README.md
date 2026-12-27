@@ -1,8 +1,21 @@
-# UZ SecureVault (Windows 11)
-1. Install Python 3.10+ (tick "Add to PATH").
-2. In this folder: `pip install -r requirements.txt`
-3. Run: `python main.py`
-4. Test: `python -m unittest discover tests -v` (needs tests/__init__.py, included)
+# UZ SecureVault
 
-## Demo
-Keys > generate key. Encrypt a file. Decrypt it and compare. Then try a different key, and an edited .uzsv file: both must be rejected.
+A Windows desktop app for file encryption and decryption using AES-256-GCM.
+
+## Features
+- Encrypt and decrypt files, and encrypt whole folders
+- Password-protected keys
+- Detects wrong keys and modified files
+- Activity history and colour themes
+
+## Run
+    py -m pip install -r requirements.txt
+    py main.py
+
+## Test
+    py -m unittest discover tests -v
+
+## How to use
+My Key > create a key. Encryption > lock a file. Decryption > unlock it with the same key.
+
+Cyber Security project, BSIT 7th semester, University of Layyah.
